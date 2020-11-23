@@ -1,48 +1,40 @@
 ## Support Information
 
-Zabbix availability and performance monitoring solution is released under open source license, here at Zabbix we understand that the key element of true enterprise-class software for a corporate customer is the availability of professional on-time technical support.
-
-For access Zabbix Community https://www.zabbix.com/community
+For access Redhat Community https://access.redhat.com/discussions?keyword=&name=&product=All&category=All&tags=All
 
 ### Additional Community Details
 | Topic                  | URL        |
 |:-------------------------|:------------|
-| Community Forum | https://www.zabbix.com/forum/ |
-| Blog Access | https://blog.zabbix.com |
-| IRC Channel | http://webchat.freenode.net/ |
-| Mailing Lists| https://sourceforge.net/projects/zabbix/lists/zabbix-announce | 
-| Zabbix Wiki| https://zabbix.org/ | 
-| Zabbix Developers | https://www.zabbix.com/developers | |
+| Community Forum | https://access.redhat.com/discussions?keyword=&name=&product=All&category=All&tags=All |
+| Blog Access | https://access.redhat.com/blogs/ |
+| Redhat Wiki| https://www.redhat.com/en/technologies/management/satellite | 
+| Redhat Developers | https://developers.redhat.com/?intcmp=701f20000012k6JAAQ | |
  
 ### Additional Support Details
 | Topic                  | URL        |
 |:-------------------------|:------------|
-| Support Portal | https://support.zabbix.com/secure/Dashboard.jspa |
-| Zabbix Share | https://share.zabbix.com |
-| Contact to Zabbix | https://www.zabbix.com/contact |
-| Projects Area | https://support.zabbix.com/secure/BrowseProjects.jspa |
-| Support and Services | https://www.zabbix.com/support |
-| Professional Services | https://www.zabbix.com/services | |
+| Support Portal | https://access.redhat.com/support |
+| Contact to Redhat | https://www.redhat.com/en/contact |
+| Support and Services | https://access.redhat.com/support | |
  
  
 ## Documentation
 
 | Topic                  | URL        |
 |:-------------------------|:------------|
-| Compatibility Matrix    | https://www.zabbix.com/documentation/5.0/manual/appendix/compatibility |
-| API Documentation       | https://www.zabbix.com/documentation/5.0/start |
-| Zabbix Documentation       | https://www.zabbix.com/manuals |
-| Zabbix Ansible | https://www.zabbix.com/integrations/ansible |
-| Lifecycle Management Information | https://www.zabbix.com/life_cycle_and_release_policy | |
+| Compatibility Matrix    | https://access.redhat.com/support/policy/updates/satellite |
+| API Documentation       | https://access.redhat.com/documentation/en-us/red_hat_satellite/6.7/html/api_guide/index |
+| Satellite Documentation       | https://access.redhat.com/documentation/en-US/Red_Hat_Satellite/6.7/ |
+| Satellite Ansible | https://www.redhat.com/en/blog/getting-started-ansible-satellite |
+| Lifecycle Management Information | https://access.redhat.com/support/policy/updates/satellite | |
 
  
  ## version Details.
 
  | Topic                  | Version       |
 |:-------------------------|:------------|
-| Current version    | 5.0.2 |
+| Current version    | 6.7 |
 | Stable version    | Yes |
 | Outdated version       |  No |
-| Latest Version    | 5.2.1 |
-| Supported os | https://www.zabbix.com/whats_new_5_0 |
-| Released Notes | https://www.zabbix.com/rn/rn5.0.2 |
+| Latest Version    | 6.8 |
+| Supported os | Rhel 7 |
