@@ -9,8 +9,8 @@ For access zookeeper Community https://cwiki.apache.org/confluence/display/ZOOKE
 | Blog Access | https://zookeeper.apache.org/releases.html#news |
 | IRC Channel | https://zookeeper.apache.org/irc.html |
 | Mailing Lists| https://zookeeper.apache.org/lists.html | 
-| Zabbix Wiki| https://cwiki.apache.org/confluence/display/ZOOKEEPER/Index | 
-| Zabbix Developers | https://issues.apache.org/jira/projects/ZOOKEEPER/issues | |
+| zookeeper Wiki| https://cwiki.apache.org/confluence/display/ZOOKEEPER/Index | 
+| zookeeper Developers | https://issues.apache.org/jira/projects/ZOOKEEPER/issues | |
  
 ### Additional Support Details
 | Topic                  | URL        |
@@ -25,7 +25,7 @@ For access zookeeper Community https://cwiki.apache.org/confluence/display/ZOOKE
 | Topic                  | URL        |
 |:-------------------------|:------------|
 | Compatibility Matrix    | https://docs.confluent.io/platform/current/installation/versions-interoperability.html |
-| Zabbix Documentation       | https://zookeeper.apache.org/documentation.html |
+| zookeeper Documentation       | https://zookeeper.apache.org/documentation.html |
 
  
  ## version Details.
